@@ -1,0 +1,6 @@
+{
+  "name": "G.trans Universe",
+  "description": "An immersive, cinematic 3D scrollytelling experience of G.trans, the next-generation translation platform connecting humanity, planets, and galaxies through a living communication network.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
